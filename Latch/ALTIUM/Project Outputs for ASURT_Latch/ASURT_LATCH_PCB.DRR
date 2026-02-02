@@ -1,0 +1,23 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ASURT_LATCH_PCB.PcbDoc   12/18/2025  12:46:16 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : ASURT_LATCH_PCB.TXT
+EIA File   : ASURT_LATCH_PCB.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      28mil (0.711mm)                                           Round             13        PTH        8.33inch (211.47mm)
+T2      34mil (0.851mm)                                           Round             4         PTH        0.50inch (12.70mm)
+T3      35mil (0.899mm)                                           Round             38        PTH        7.76inch (197.14mm)
+T4      41mil (1.049mm)                                           Round             2         PTH        0.10inch (2.54mm)
+T5      44mil (1.118mm)                                           Round             16        PTH        1.70inch (43.18mm)
+T6      51mil (1.29mm)                                            Round             1         PTH        0.00inch (0.00mm)
+T7      52mil (1.321mm)                                           Round             4         PTH        1.43inch (36.20mm)
+T8      55mil (1.4mm)                                             Round             3         PTH        0.20inch (5.08mm)
+T9      134mil (3.401mm)                                          Round             4         NPTH       6.58inch (167.01mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              85
+
+Total Processing Time (hh:mm:ss) : 00:00:00
