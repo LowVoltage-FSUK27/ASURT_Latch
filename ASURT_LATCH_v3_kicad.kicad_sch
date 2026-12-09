@@ -6105,7 +6105,7 @@
 		)
 		(uuid "c04b7e9d-98d5-4508-8a7c-7612ffba93f7")
 	)
-	(text "If SIG is AMS: R4 is removed (OC). R6 is 0 ohm (SC)."
+	(text "If SIG is AMS: R2 is removed (OC). R4 is 0 ohm (SC)."
 		(exclude_from_sim no)
 		(at 152.4 203.2 0)
 		(effects
@@ -6182,7 +6182,7 @@
 		)
 		(uuid "f3c22e21-d45b-49ad-a754-16f8bab6e5e4")
 	)
-	(text "If SIG is IMD: R3 is removed (OC)"
+	(text "If SIG is IMD: R1 is removed (OC)"
 		(exclude_from_sim no)
 		(at 152.4 198.12 0)
 		(effects
@@ -6258,12 +6258,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33e76108-760c-423e-93b7-8a3c8f5782d6")
-	)
-	(junction
-		(at 101.6 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a131b4c-a9ac-4d08-b69d-f7f91e5e7332")
 	)
 	(junction
 		(at 309.88 189.23)
@@ -6426,12 +6420,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee519f87-1aab-42a3-9b32-d7094312e0d4")
-	)
-	(junction
-		(at 93.98 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f571d3da-951c-4224-ad5b-5b6121c9bd87")
 	)
 	(junction
 		(at 309.88 190.5)
@@ -7515,7 +7503,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 39.37) (xy 93.98 39.37)
+			(xy 91.44 39.37) (xy 102.87 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7967,16 +7955,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 39.37) (xy 102.87 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb472c79-50b5-448d-a7db-5785818a8971")
-	)
-	(wire
-		(pts
 			(xy 243.84 66.04) (xy 238.76 66.04)
 		)
 		(stroke
@@ -8024,16 +8002,6 @@
 			(type default)
 		)
 		(uuid "d18ba051-a017-4430-83dd-d2331714f6c3")
-	)
-	(wire
-		(pts
-			(xy 101.6 74.93) (xy 109.22 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4ac2ab8-b764-4eb6-b530-dacaa99bab6c")
 	)
 	(wire
 		(pts
@@ -8288,7 +8256,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 74.93) (xy 101.6 74.93)
+			(xy 99.06 74.93) (xy 109.22 74.93)
 		)
 		(stroke
 			(width 0)
@@ -9229,7 +9197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "038a8735-f03e-4c6c-9c25-9097000650c2")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR038"
 			(at 220.98 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -9287,7 +9255,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR034")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -9304,7 +9272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0411729f-f39f-487d-be47-f831918b818e")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR033"
 			(at 208.28 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9361,7 +9329,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR028")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9453,7 +9421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06f2df34-e9f4-4ed6-840e-cc23e77121eb")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR031"
 			(at 198.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9511,7 +9479,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR026")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9528,7 +9496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08012722-12dc-42fc-b723-547999f5924f")
-		(property "Reference" "R6"
+		(property "Reference" "R4"
 			(at 205.486 245.237 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9640,7 +9608,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R6")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9836,7 +9804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b61fc76-b290-457c-a310-5661fcb9861c")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR022"
 			(at 167.64 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9895,7 +9863,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR018")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9912,7 +9880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f6ab997-2b6f-4858-9b90-508cf210c52f")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR058"
 			(at 392.43 127 0)
 			(hide yes)
 			(show_name no)
@@ -9970,7 +9938,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR048")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -9987,7 +9955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1240ff5d-df3f-4f7e-ae73-3ebfae22ec9d")
-		(property "Reference" "R9"
+		(property "Reference" "R7"
 			(at 340.36 41.656 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10099,7 +10067,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -10374,7 +10342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15498039-11c6-424b-836b-6142aeb67ccd")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10431,7 +10399,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10448,7 +10416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15ebe43a-a273-4468-a1c3-36d2b57cb57d")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR039"
 			(at 226.06 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10506,7 +10474,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR035")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -10523,7 +10491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16757bed-9160-4338-b1d2-8f5c5e0ecba8")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR041"
 			(at 233.68 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -10582,7 +10550,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR037")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -10599,7 +10567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "169186b5-13ff-41e1-92e7-6431930bd35b")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR021"
 			(at 119.38 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10656,7 +10624,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR056")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10770,7 +10738,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-30xx"
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA6045S"
 			(at 378.46 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10829,7 +10797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1da25468-b155-46c8-ade9-aae0fcaab23c")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR028"
 			(at 190.5 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -10887,7 +10855,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR024")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -10904,7 +10872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "212ccca3-ddde-4927-8c00-255cfd1e60c2")
-		(property "Reference" "R15"
+		(property "Reference" "R12"
 			(at 350.266 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11016,7 +10984,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R15")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -11186,7 +11154,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2660cb62-1599-43a8-b3a6-9e7d72682b03")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR020"
 			(at 104.14 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11244,7 +11212,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR017")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -11822,7 +11790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "294757b1-80e1-478a-8d82-22de7d888b7e")
-		(property "Reference" "R13"
+		(property "Reference" "R10"
 			(at 350.266 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11833,7 +11801,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "2k"
 			(at 350.52 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11934,7 +11902,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R13")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12728,7 +12696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "364f10d1-d30a-4965-a705-25cc3f661ea6")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR057"
 			(at 386.08 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -12786,7 +12754,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR050")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -12803,7 +12771,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3cb23202-5f04-40cf-b42d-eda7d5303904")
-		(property "Reference" "R4"
+		(property "Reference" "R2"
 			(at 171.45 228.346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12915,7 +12883,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -13499,7 +13467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47cf6dee-6b4a-44fd-9fe0-36915fac2d72")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR054"
 			(at 360.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13557,7 +13525,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR059")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -13574,7 +13542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a180d47-9dbe-4636-9e77-92d0d3d24a2e")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR046"
 			(at 264.16 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -13632,7 +13600,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR042")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -13649,7 +13617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ace7e47-bf57-4335-b3e6-f3ee1363ec61")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR040"
 			(at 226.06 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -13706,7 +13674,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR036")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -13828,7 +13796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5057a20b-d249-4162-9f09-3703912bbbf7")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at 182.88 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13940,7 +13908,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R5")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -13957,7 +13925,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "515557d9-97b1-4a53-ba83-71e5abee83da")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR024"
 			(at 177.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14014,7 +13982,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR020")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -14031,7 +13999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "562dddab-e0f5-4209-bf9f-39fecca1d5be")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR034"
 			(at 208.28 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -14089,7 +14057,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR029")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -14474,7 +14442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b736a29-ad96-4aa1-a4f7-143917d240bf")
-		(property "Reference" "R14"
+		(property "Reference" "R11"
 			(at 350.266 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14586,7 +14554,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R14")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -14603,7 +14571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d6760df-1cf8-499f-901a-f4b66091e8a2")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR035"
 			(at 210.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -14661,7 +14629,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR031")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -15245,7 +15213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "617659bd-f315-49ab-92f1-23ff89c3a83a")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR013"
 			(at 73.66 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -15302,7 +15270,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR051")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -15319,7 +15287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63c64312-1824-41cd-b650-e1f37a2a4d2d")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR049"
 			(at 325.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -15376,7 +15344,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR060")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -15393,7 +15361,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64871ad5-fa5d-4620-8de2-e7f187d319a1")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR036"
 			(at 220.98 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15450,7 +15418,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR032")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -15467,7 +15435,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "691384e6-39a8-471d-89ca-8cffb1a644fb")
-		(property "Reference" "R17"
+		(property "Reference" "R14"
 			(at 370.84 205.486 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15579,7 +15547,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R17")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15596,7 +15564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6dc05ad2-ef34-4064-bf11-a5c90a2919fa")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR012"
 			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -15655,7 +15623,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR010")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -16549,7 +16517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "845c5e77-f140-4931-b277-b295533d4889")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR056"
 			(at 386.08 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16606,7 +16574,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR049")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -17308,7 +17276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d838b6b-505d-492a-9aea-5632f01d5bd2")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR030"
 			(at 198.12 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17367,7 +17335,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR027")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -17384,7 +17352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f2c8d14-979f-4fdc-87d2-e123a5bf8084")
-		(property "Reference" "R3"
+		(property "Reference" "R1"
 			(at 171.45 220.726 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17496,7 +17464,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -17513,7 +17481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91a59d8b-3c4c-41dd-aeb5-f5db43f5fc49")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 58.42 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -17570,136 +17538,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Schematic-Lib-PhilsLab:RES_0805")
-		(at 93.98 34.29 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92d305d0-5ce2-4e6c-b637-6be4518fa004")
-		(property "Reference" "R1"
-			(at 95.123 34.036 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "10k"
-			(at 95.123 36.576 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 93.98 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor SMD 0805"
-			(at 93.98 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "*"
-			(at 92.837 28.702 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "*"
-			(at 92.837 28.702 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "DISTRIBUTOR LINK" "*"
-			(at 92.837 28.702 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "LCSC" "*"
-			(at 92.837 28.702 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(pin "2"
-			(uuid "3894b964-e392-4e6e-a454-1ac37071eb80")
-		)
-		(pin "1"
-			(uuid "3ef93f82-203d-436a-ab89-c740ca6a8766")
-		)
-		(instances
-			(project "ASURT_LATCH_v3_kicad"
-				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R1")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -18069,135 +17908,6 @@
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Schematic-Lib-PhilsLab:RES_0805")
-		(at 101.6 69.85 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97da5742-035e-4116-a2e4-225c2105557b")
-		(property "Reference" "R2"
-			(at 102.743 69.596 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "10k"
-			(at 102.743 72.136 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor SMD 0805"
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "*"
-			(at 100.457 64.262 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "*"
-			(at 100.457 64.262 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "DISTRIBUTOR LINK" "*"
-			(at 100.457 64.262 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "LCSC" "*"
-			(at 100.457 64.262 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(pin "1"
-			(uuid "7d2b9944-3310-4a4f-9f44-1b75edf6d786")
-		)
-		(pin "2"
-			(uuid "fc05e9db-7368-4744-a014-9365a442717d")
-		)
-		(instances
-			(project "ASURT_LATCH_v3_kicad"
-				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -18886,7 +18596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a095bfd5-7f67-4615-9818-522fb19b7f6b")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR032"
 			(at 205.74 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -18945,7 +18655,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR030")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -18962,7 +18672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a36e429f-a6af-4d96-a010-3f32f98d8363")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR017"
 			(at 91.44 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -19020,7 +18730,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR013")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -19037,7 +18747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a711ca8a-e566-40fe-933a-a099dd92e6fb")
-		(property "Reference" "R16"
+		(property "Reference" "R15"
 			(at 374.65 131.572 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19149,7 +18859,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R16")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -19166,7 +18876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8d95d2a-d0ac-4704-9cdb-64297872c6c4")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR019"
 			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -19224,7 +18934,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR016")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -19425,7 +19135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2adfe41-165d-4dfc-be5e-8da81707f559")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR042"
 			(at 233.68 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -19484,7 +19194,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR038")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -19501,7 +19211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b39088eb-ddeb-422e-af27-977d7cf8392a")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR015"
 			(at 78.74 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -19560,7 +19270,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR054")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -19577,7 +19287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6129f00-d9a0-49e7-9f9b-eabdc8ce2821")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 368.173 144.526 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19689,7 +19399,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -19706,7 +19416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6216fb2-62aa-4972-b74e-126c8612e8ab")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR029"
 			(at 193.04 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -19763,7 +19473,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR025")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -19780,7 +19490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b73742ac-03f6-459a-9ee4-33fbb7730073")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 60.96 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -19838,7 +19548,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -19855,7 +19565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b83038ad-8b2b-43da-9684-ad1e074fbd46")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 313.69 200.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19967,7 +19677,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -19984,7 +19694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b927ac38-e510-4d57-9041-2a924527970d")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR051"
 			(at 340.36 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -20042,7 +19752,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR046")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -20059,7 +19769,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be39c555-66ea-4213-9b7c-76f1211282db")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR053"
 			(at 360.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20117,7 +19827,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR058")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -20134,7 +19844,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c07ae702-9fa9-49c4-b3ca-196e0ce8e4fa")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR016"
 			(at 81.28 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20192,7 +19902,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR012")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -20209,7 +19919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1b4ab72-f6a8-47dd-9e7d-dbed21162e29")
-		(property "Reference" "R10"
+		(property "Reference" "R8"
 			(at 343.662 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20321,7 +20031,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R10")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -20338,7 +20048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4512a85-4f3c-403a-b393-88b5ac018581")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR047"
 			(at 309.88 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -20395,7 +20105,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR043")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -20412,7 +20122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5f54ee5-8713-4459-badc-fec792aba03e")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR050"
 			(at 336.55 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -20469,7 +20179,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR045")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -20707,7 +20417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c91b8709-9915-4448-8958-3cbe8b9107c4")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR025"
 			(at 177.8 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -20765,7 +20475,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR021")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -20782,7 +20492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cbc2ff8a-73e2-4ce4-8ddb-99acecc31a70")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR07"
 			(at 53.34 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -20841,7 +20551,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR052")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -20858,7 +20568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ceb2797a-ab8f-42f8-8a3f-f9f6eeb3da86")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR037"
 			(at 220.98 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -20916,7 +20626,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR033")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -21906,7 +21616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db64773b-658b-4e3b-a518-91110e5c57db")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR010"
 			(at 63.5 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21965,7 +21675,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR053")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -22135,7 +21845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddf312d6-6bb8-4bdf-b9ec-6fe9b8553695")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR026"
 			(at 181.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22192,7 +21902,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR022")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -22209,7 +21919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e133afb3-cfde-4dd9-a566-ae60b572ad8a")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR018"
 			(at 93.98 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -22268,7 +21978,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR055")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -22360,7 +22070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2a93739-9f14-4234-b84e-9275bf533a13")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR027"
 			(at 182.88 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -22419,7 +22129,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR023")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -22886,7 +22596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e588863c-4513-47e6-aeca-5a571f3a50e8")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR055"
 			(at 361.95 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -22944,7 +22654,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR047")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -22961,7 +22671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e90ecd07-c809-4b0f-a748-44ebcb20d158")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR044"
 			(at 254 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -23019,7 +22729,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR040")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -23036,7 +22746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e97a7850-b93a-4cc8-9aa2-ee698af986d6")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR014"
 			(at 78.74 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -23095,7 +22805,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR011")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -23112,7 +22822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9abf204-ee9b-494b-bfb3-0c34b3e3119d")
-		(property "Reference" "R7"
+		(property "Reference" "R5"
 			(at 222.123 251.206 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23224,7 +22934,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R7")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -23397,7 +23107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efad4261-1bac-4a6f-8f1d-121704334d70")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR045"
 			(at 254 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -23455,7 +23165,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR041")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -23472,7 +23182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1737b65-1cbb-4154-a09b-8bb4df306b13")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR052"
 			(at 360.68 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23530,7 +23240,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR057")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -23547,7 +23257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1a3fee9-60f4-4b2b-877a-23f2e32a94d3")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR043"
 			(at 238.76 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -23605,7 +23315,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR039")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -23735,154 +23445,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ASURT_LATCH_v3_kicad-altium-import:+5V_BAR")
-		(at 101.6 64.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f36821e7-c2b0-42d5-9fd1-0ef761a42a1c")
-		(property "Reference" "#PWR015"
-			(at 101.6 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 101.6 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 101.6 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "4ebb0582-0259-4707-96c1-63860f31fac0")
-		)
-		(instances
-			(project "ASURT_LATCH_v3_kicad"
-				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ASURT_LATCH_v3_kicad-altium-import:+5V_BAR")
-		(at 93.98 29.21 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f36dfbd7-15ff-4d9d-af16-6cb911d943ed")
-		(property "Reference" "#PWR014"
-			(at 93.98 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 93.98 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "8142ae41-b436-4a8f-b782-00c7cd86a521")
-		)
-		(instances
-			(project "ASURT_LATCH_v3_kicad"
-				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 309.88 220.98 0)
 		(unit 1)
@@ -23893,7 +23455,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f47cc741-0863-4dd4-9b93-4b1f3b92a37b")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR048"
 			(at 309.88 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23951,7 +23513,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR044")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -23968,7 +23530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5385341-3e78-4bae-9be2-2cd0d10e7dad")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR023"
 			(at 170.18 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -24027,7 +23589,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "#PWR019")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -24044,7 +23606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6742fa1-763f-4241-bded-ba9e98e1d039")
-		(property "Reference" "R11"
+		(property "Reference" "R9"
 			(at 348.488 215.138 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24156,7 +23718,7 @@
 		(instances
 			(project "ASURT_LATCH_v3_kicad"
 				(path "/7139218d-ba85-4430-85f9-4dc8e7a18588"
-					(reference "R11")
+					(reference "R9")
 					(unit 1)
 				)
 			)
